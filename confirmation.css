@@ -1,0 +1,485 @@
+/* Estilos para a página de confirmação */
+
+/* Estilos gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f0f5ff;
+    background-image: linear-gradient(135deg, #f0f5ff 0%, #e6f0ff 100%);
+    padding-top: 60px; /* Espaço para a barra de navegação fixa */
+}
+
+/* Barra de navegação superior */
+.app-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    height: 60px;
+    display: flex;
+    align-items: center;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 20px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+}
+
+.header-icon {
+    font-size: 20px;
+    color: #0066b2;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.header-icon:hover {
+    color: #003366;
+}
+
+/* Página de confirmação */
+.confirmation-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Card de confirmação */
+.confirmation-card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 102, 178, 0.15);
+    padding: 40px;
+    max-width: 600px;
+    width: 100%;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Ícone de confirmação */
+.confirmation-icon {
+    width: 100px;
+    height: 100px;
+    background-color: #d4edda;
+    color: #28a745;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 30px;
+    font-size: 50px;
+    animation: scaleIn 0.5s ease-out 0.3s both;
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+/* Título e mensagem */
+.confirmation-title {
+    color: #28a745;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.confirmation-message {
+    margin-bottom: 30px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Container de status */
+.status-container {
+    margin: 30px 0;
+    padding: 20px;
+    background-color: #f1f9ff;
+    border-radius: 12px;
+    border-left: 4px solid #0066b2;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.status-title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    color: #0066b2;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.status-title i {
+    margin-right: 10px;
+}
+
+/* Passos do status */
+.status-steps {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    position: relative;
+}
+
+.status-steps::before {
+    content: '';
+    position: absolute;
+    top: 15px;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: #e0e0e0;
+    z-index: 1;
+}
+
+.step {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    width: 33.33%;
+}
+
+.step-icon {
+    width: 35px;
+    height: 35px;
+    background-color: #e0e0e0;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 10px;
+    color: #fff;
+    font-size: 16px;
+    position: relative;
+    transition: background-color 0.3s ease;
+}
+
+.step.active .step-icon {
+    background-color: #0066b2;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(0, 102, 178, 0.4);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(0, 102, 178, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(0, 102, 178, 0);
+    }
+}
+
+.step.completed .step-icon {
+    background-color: #28a745;
+}
+
+.step-text {
+    font-size: 14px;
+    color: #666;
+    font-weight: 500;
+}
+
+.step.active .step-text {
+    color: #0066b2;
+    font-weight: 600;
+}
+
+.step.completed .step-text {
+    color: #28a745;
+}
+
+/* Animação de carregamento */
+.loading-animation {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.loading-dot {
+    width: 12px;
+    height: 12px;
+    margin: 0 5px;
+    background-color: #0066b2;
+    border-radius: 50%;
+    display: inline-block;
+    animation: loading 1.4s infinite ease-in-out both;
+}
+
+.loading-dot:nth-child(1) {
+    animation-delay: -0.32s;
+}
+
+.loading-dot:nth-child(2) {
+    animation-delay: -0.16s;
+}
+
+@keyframes loading {
+    0%, 80%, 100% { 
+        transform: scale(0);
+    } 40% { 
+        transform: scale(1.0);
+    }
+}
+
+/* Botões de ação */
+.action-buttons {
+    margin-top: 30px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #0066b2;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+    box-shadow: 0 4px 15px rgba(0, 102, 178, 0.2);
+}
+
+.btn-primary:hover {
+    background-color: #005091;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 102, 178, 0.3);
+}
+
+.btn-secondary {
+    display: inline-block;
+    background-color: transparent;
+    color: #0066b2;
+    padding: 11px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    border: 1px solid #0066b2;
+    cursor: pointer;
+}
+
+.btn-secondary:hover {
+    background-color: #f1f9ff;
+    transform: translateY(-2px);
+}
+
+/* Notificações estilo app */
+.app-notification {
+    position: fixed;
+    top: 70px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-20px);
+    width: 90%;
+    max-width: 400px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 2000;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.app-notification.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.notification-content {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.notification-content i {
+    color: #0066b2;
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.notification-close {
+    background: none;
+    border: none;
+    color: #999;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 5px;
+}
+
+/* Notificação push estilo mobile */
+.push-notification {
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-100%);
+    width: 90%;
+    max-width: 400px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 12px 15px;
+    z-index: 2000;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+}
+
+.push-notification.show {
+    transform: translateX(-50%) translateY(0);
+}
+
+.push-notification-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.push-notification-header img {
+    margin-right: 8px;
+}
+
+.push-notification-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+    flex: 1;
+}
+
+.push-notification-time {
+    font-size: 11px;
+    color: #888;
+}
+
+.push-notification-body h4 {
+    font-size: 14px;
+    margin: 0 0 5px 0;
+    color: #000;
+}
+
+.push-notification-body p {
+    font-size: 13px;
+    margin: 0;
+    color: #555;
+}
+
+/* Menu de navegação inferior */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #666;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 5px 0;
+    transition: all 0.3s ease;
+    width: 25%;
+    text-align: center;
+}
+
+.nav-item i {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.nav-item.active {
+    color: #0066b2;
+    font-weight: 600;
+}
+
+.nav-item:hover {
+    color: #0066b2;
+}
+
+/* Ajuste para o espaço do menu inferior */
+.confirmation-page {
+    padding-bottom: 70px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .confirmation-card {
+        padding: 30px 20px;
+    }
+    
+    .step-text {
+        font-size: 12px;
+    }
+    
+    .confirmation-title {
+        font-size: 24px;
+    }
+    
+    .confirmation-message {
+        font-size: 16px;
+    }
+    
+    .action-buttons .btn-primary,
+    .action-buttons .btn-secondary {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+    
+    .nav-item span {
+        font-size: 10px;
+    }
+}

@@ -1,0 +1,436 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOPWORK INTERNACIONAL - Oportunidades Profissionais</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <meta name="theme-color" content="#0066b2">
+    <link rel="icon" href="logo.svg">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="logo.svg" alt="TOPWORK INTERNACIONAL Logo" height="40">
+            </div>
+            <div class="header-actions">
+                <a href="#" class="header-icon"><i class="fas fa-bell"></i></a>
+                <a href="#" class="header-icon"><i class="fas fa-user-circle"></i></a>
+            </div>
+        </div>
+    </header>
+    
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#inicio" class="active"><i class="fas fa-home"></i> Início</a></li>
+            <li><a href="#sobre"><i class="fas fa-building"></i> Sobre Nós</a></li>
+            <li><a href="#contratacao"><i class="fas fa-briefcase"></i> Oportunidades</a></li>
+            <li><a href="#contrato"><i class="fas fa-file-contract"></i> Contrato</a></li>
+            <li><a href="#contato"><i class="fas fa-envelope"></i> Contato</a></li>
+        </ul>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h1>Oportunidades Profissionais na TOPWORK INTERNACIONAL</h1>
+            <p>Vagas para diversos perfis profissionais em operações nacionais e internacionais</p>
+            <a href="#contratacao" class="btn-primary">Candidate-se Agora</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="about">
+        <div class="container">
+            <h2>Sobre a TOPWORK INTERNACIONAL</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="about-image.svg" alt="TOPWORK INTERNACIONAL">
+                </div>
+                <div class="about-text">
+                    <p>A TOPWORK INTERNACIONAL é uma agência líder em recrutamento e seleção de profissionais para diversas áreas, conectando talentos com oportunidades em todo o território nacional e internacional.</p>
+                    <p>Com uma equipe especializada e processos modernos, garantimos as melhores colocações para nossos candidatos e soluções eficientes para nossos parceiros corporativos.</p>
+                    <ul class="benefits">
+                        <li><i class="fas fa-check-circle"></i> Remuneração competitiva</li>
+                        <li><i class="fas fa-check-circle"></i> Plano de carreira</li>
+                        <li><i class="fas fa-check-circle"></i> Desenvolvimento profissional</li>
+                        <li><i class="fas fa-check-circle"></i> Benefícios exclusivos</li>
+                        <li><i class="fas fa-check-circle"></i> Oportunidades internacionais</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contratacao" class="hiring">
+        <div class="container">
+            <h2>Oportunidades Profissionais</h2>
+            <p class="section-description">Preencha o formulário abaixo para se candidatar às vagas disponíveis na TOPWORK INTERNACIONAL</p>
+            
+            <form id="hiring-form" class="digital-form">
+                <div class="form-group">
+                    <h3>Dados Pessoais</h3>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="nome">Nome Completo*</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="cpf">CPF*</label>
+                            <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="rg">RG*</label>
+                            <input type="text" id="rg" name="rg" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="data-nascimento">Data de Nascimento*</label>
+                            <input type="date" id="data-nascimento" name="data-nascimento" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="nacionalidade">Nacionalidade*</label>
+                            <input type="text" id="nacionalidade" name="nacionalidade" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="estado-civil">Estado Civil*</label>
+                            <select id="estado-civil" name="estado-civil" required>
+                                <option value="">Selecione</option>
+                                <option value="solteiro">Solteiro(a)</option>
+                                <option value="casado">Casado(a)</option>
+                                <option value="divorciado">Divorciado(a)</option>
+                                <option value="viuvo">Viúvo(a)</option>
+                                <option value="uniao-estavel">União Estável</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <h3>Contato</h3>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="telefone">Telefone*</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="email">E-mail*</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field full-width">
+                            <label for="endereco">Endereço Completo*</label>
+                            <input type="text" id="endereco" name="endereco" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="cidade">Cidade*</label>
+                            <input type="text" id="cidade" name="cidade" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="estado">Estado*</label>
+                            <input type="text" id="estado" name="estado" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="cep">CEP*</label>
+                            <input type="text" id="cep" name="cep" placeholder="00000-000" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <h3>Informações Profissionais</h3>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="area-atuacao">Área de Atuação*</label>
+                            <select id="area-atuacao" name="area-atuacao" required>
+                                <option value="">Selecione</option>
+                                <option value="administrativo">Administrativo</option>
+                                <option value="logistica">Logística e Transporte</option>
+                                <option value="tecnologia">Tecnologia</option>
+                                <option value="comercial">Comercial</option>
+                                <option value="operacional">Operacional</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="nivel-experiencia">Nível de Experiência*</label>
+                            <select id="nivel-experiencia" name="nivel-experiencia" required>
+                                <option value="">Selecione</option>
+                                <option value="estagiario">Estagiário</option>
+                                <option value="junior">Júnior</option>
+                                <option value="pleno">Pleno</option>
+                                <option value="senior">Sênior</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="documento-profissional">Documento Profissional (se aplicável)</label>
+                            <input type="text" id="documento-profissional" name="documento-profissional">
+                        </div>
+                        <div class="form-field">
+                            <label for="tipo-documento">Tipo de Documento</label>
+                            <select id="tipo-documento" name="tipo-documento">
+                                <option value="">Selecione</option>
+                                <option value="cnh">CNH</option>
+                                <option value="crea">CREA</option>
+                                <option value="crm">CRM</option>
+                                <option value="crc">CRC</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="validade-documento">Validade do Documento (se aplicável)</label>
+                            <input type="date" id="validade-documento" name="validade-documento">
+                        </div>
+                        <div class="form-field">
+                            <label for="experiencia">Tempo de Experiência (anos)*</label>
+                            <input type="number" id="experiencia" name="experiencia" min="0" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field full-width">
+                            <label for="habilidades">Habilidades Profissionais*</label>
+                            <div class="checkbox-group">
+                                <label><input type="checkbox" name="habilidades" value="comunicacao"> Comunicação</label>
+                                <label><input type="checkbox" name="habilidades" value="trabalho-equipe"> Trabalho em Equipe</label>
+                                <label><input type="checkbox" name="habilidades" value="lideranca"> Liderança</label>
+                                <label><input type="checkbox" name="habilidades" value="ingles"> Inglês</label>
+                                <label><input type="checkbox" name="habilidades" value="espanhol"> Espanhol</label>
+                                <label><input type="checkbox" name="habilidades" value="informatica"> Informática</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field full-width">
+                            <label for="experiencia-detalhes">Descreva sua Experiência Profissional*</label>
+                            <textarea id="experiencia-detalhes" name="experiencia-detalhes" rows="4" required></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <h3>Documentos</h3>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="upload-documento">Documento Profissional (PDF ou JPG)*</label>
+                            <input type="file" id="upload-documento" name="upload-documento" accept=".pdf,.jpg,.jpeg,.png" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="upload-comprovante">Comprovante de Residência (PDF ou JPG)*</label>
+                            <input type="file" id="upload-comprovante" name="upload-comprovante" accept=".pdf,.jpg,.jpeg,.png" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="upload-curriculo">Currículo (PDF)*</label>
+                            <input type="file" id="upload-curriculo" name="upload-curriculo" accept=".pdf" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="upload-adicional">Documento Adicional (opcional)</label>
+                            <input type="file" id="upload-adicional" name="upload-adicional" accept=".pdf,.jpg,.jpeg,.png">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <h3>Termos e Condições</h3>
+                    <div class="form-row">
+                        <div class="form-field full-width">
+                            <div class="terms-container">
+                                <p>Ao enviar este formulário, declaro que li e concordo com os <a href="#contrato" class="terms-link">termos do contrato</a> da TOPWORK INTERNACIONAL.</p>
+                            </div>
+                            <div class="checkbox-group">
+                                <label><input type="checkbox" id="aceite-termos" name="aceite-termos" required> Concordo com os termos e condições*</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">Enviar Candidatura</button>
+                    <button type="reset" class="btn-secondary">Limpar Formulário</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section id="contrato" class="contract">
+        <div class="container">
+            <h2>Contrato de Prestação de Serviços</h2>
+            <div class="contract-content">
+                <div class="contract-text">
+                    <h3>CONTRATO DE PRESTAÇÃO DE SERVIÇOS PROFISSIONAIS</h3>
+                    
+                    <h4>CLÁUSULA PRIMEIRA - DO OBJETO</h4>
+                    <p>O presente contrato tem por objeto a prestação de serviços profissionais pelo CONTRATADO à CONTRATANTE, conforme a área de atuação e as condições estabelecidas neste instrumento.</p>
+                    
+                    <h4>CLÁUSULA SEGUNDA - DAS OBRIGAÇÕES DO CONTRATADO</h4>
+                    <p>O CONTRATADO se compromete a:</p>
+                    <ol>
+                        <li>Prestar os serviços com zelo, diligência e profissionalismo;</li>
+                        <li>Manter válidos e regulares seus documentos e registros profissionais necessários para o exercício da função;</li>
+                        <li>Cumprir rigorosamente as normas técnicas e de segurança aplicáveis à sua área de atuação;</li>
+                        <li>Zelar pelos equipamentos e materiais sob sua responsabilidade;</li>
+                        <li>Comunicar imediatamente à CONTRATANTE qualquer ocorrência anormal durante a execução dos serviços;</li>
+                        <li>Manter sigilo sobre informações confidenciais a que tiver acesso durante a prestação dos serviços;</li>
+                        <li>Apresentar-se adequadamente trajado e em condições compatíveis com a função;</li>
+                        <li>Submeter-se a exames e avaliações quando solicitado pela CONTRATANTE;</li>
+                        <li>Cumprir os horários e cronogramas estabelecidos pela CONTRATANTE;</li>
+                        <li>Preencher corretamente os relatórios e demais documentos solicitados.</li>
+                    </ol>
+                    
+                    <h4>CLÁUSULA TERCEIRA - DAS OBRIGAÇÕES DA CONTRATANTE</h4>
+                    <p>A CONTRATANTE se compromete a:</p>
+                    <ol>
+                        <li>Fornecer os recursos e condições adequadas para a execução dos serviços;</li>
+                        <li>Disponibilizar equipamentos e materiais necessários para o trabalho;</li>
+                        <li>Fornecer acesso às informações necessárias para a execução dos serviços;</li>
+                        <li>Pagar pontualmente a remuneração acordada;</li>
+                        <li>Fornecer instruções claras sobre procedimentos e expectativas;</li>
+                        <li>Contratar seguros adequados quando necessário;</li>
+                        <li>Reembolsar despesas previamente autorizadas e devidamente comprovadas.</li>
+                    </ol>
+                    
+                    <h4>CLÁUSULA QUARTA - DA REMUNERAÇÃO</h4>
+                    <p>Pela prestação dos serviços, a CONTRATANTE pagará ao CONTRATADO o valor acordado conforme a modalidade de contratação, a ser pago até o 5º dia útil do mês subsequente ao da prestação dos serviços, mediante depósito bancário na conta do CONTRATADO.</p>
+                    
+                    <h4>CLÁUSULA QUINTA - DA VIGÊNCIA</h4>
+                    <p>O presente contrato terá vigência conforme acordado entre as partes, podendo ser prorrogado mediante termo aditivo assinado por ambas as partes.</p>
+                    
+                    <h4>CLÁUSULA SEXTA - DA RESCISÃO</h4>
+                    <p>O presente contrato poderá ser rescindido por qualquer das partes, mediante notificação prévia de 30 (trinta) dias, ou imediatamente, nos seguintes casos:</p>
+                    <ol>
+                        <li>Descumprimento de qualquer cláusula contratual;</li>
+                        <li>Suspensão, cassação ou vencimento de documentos profissionais necessários para a execução dos serviços;</li>
+                        <li>Execução dos serviços sob efeito de álcool ou substâncias entorpecentes;</li>
+                        <li>Danos aos equipamentos ou materiais causados por negligência, imprudência ou imperícia;</li>
+                        <li>Abandono do serviço sem justificativa;</li>
+                        <li>Faltas reiteradas e injustificadas.</li>
+                    </ol>
+                    
+                    <h4>CLÁUSULA SÉTIMA - DA NATUREZA JURÍDICA</h4>
+                    <p>O presente contrato não gera vínculo empregatício entre as partes, regendo-se pelas disposições do Código Civil Brasileiro relativas à prestação de serviços.</p>
+                    
+                    <p>Para mais detalhes sobre o contrato completo, entre em contato com nosso departamento jurídico.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informações de Contato</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Endereço: Av. Principal, 1000 - Centro</li>
+                        <li><i class="fas fa-phone"></i> Telefone: (00) 0000-0000</li>
+                        <li><i class="fas fa-envelope"></i> Email: contato@topwork.com</li>
+                        <li><i class="fas fa-clock"></i> Horário: Segunda a Sexta, 8h às 18h</li>
+                    </ul>
+                    <div class="social-media">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Envie uma Mensagem</h3>
+                    <form id="contact-form">
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="contact-nome">Nome*</label>
+                                <input type="text" id="contact-nome" name="contact-nome" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="contact-email">Email*</label>
+                                <input type="email" id="contact-email" name="contact-email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-field full-width">
+                                <label for="contact-assunto">Assunto*</label>
+                                <input type="text" id="contact-assunto" name="contact-assunto" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-field full-width">
+                                <label for="contact-mensagem">Mensagem*</label>
+                                <textarea id="contact-mensagem" name="contact-mensagem" rows="4" required></textarea>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.svg" alt="TOPWORK INTERNACIONAL Logo">
+                    <p>Conectando talentos e oportunidades profissionais no Brasil e exterior</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre Nós</a></li>
+                        <li><a href="#contratacao">Oportunidades</a></li>
+                        <li><a href="#contrato">Contrato</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Receba Nossas Novidades</h4>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Seu email" required>
+                        <button type="submit">Inscrever</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 TOPWORK INTERNACIONAL. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <nav class="bottom-nav">
+        <a href="#inicio" class="nav-item active">
+            <i class="fas fa-home"></i>
+            <span>Início</span>
+        </a>
+        <a href="#contratacao" class="nav-item">
+            <i class="fas fa-briefcase"></i>
+            <span>Vagas</span>
+        </a>
+        <a href="#contrato" class="nav-item">
+            <i class="fas fa-file-contract"></i>
+            <span>Contrato</span>
+        </a>
+        <a href="#contato" class="nav-item">
+            <i class="fas fa-headset"></i>
+            <span>Suporte</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>

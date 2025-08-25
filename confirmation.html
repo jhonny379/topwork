@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidatura Recebida - TOPWORK INTERNACIONAL</title>
+    <link rel="stylesheet" href="confirmation.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <meta name="theme-color" content="#0066b2">
+    <link rel="icon" href="logo.svg">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="logo.svg" alt="TOPWORK INTERNACIONAL Logo" height="40">
+            </div>
+            <div class="header-actions">
+                <a href="#" class="header-icon"><i class="fas fa-bell"></i></a>
+                <a href="#" class="header-icon"><i class="fas fa-user-circle"></i></a>
+            </div>
+        </div>
+    </header>
+    
+    <div class="confirmation-page">
+        <div class="confirmation-card">
+            <div class="confirmation-icon">
+                <img src="notification-icon.svg" alt="Confirmação" width="80" height="80">
+            </div>
+            <h1 class="confirmation-title">Candidatura Recebida!</h1>
+            <p class="confirmation-message">Agradecemos pelo seu interesse em fazer parte da equipe TOPWORK INTERNACIONAL. Seus dados foram enviados com sucesso e estão sendo analisados pela nossa central de recrutamento.</p>
+            
+            <div class="status-container">
+                <div class="status-title">
+                    <i class="fas fa-clipboard-list"></i>
+                    <span>Status da sua candidatura</span>
+                </div>
+                <p>Acompanhe o progresso da sua candidatura:</p>
+                
+                <div class="loading-animation">
+                    <span class="loading-dot"></span>
+                    <span class="loading-dot"></span>
+                    <span class="loading-dot"></span>
+                </div>
+                
+                <div class="status-steps">
+                    <div class="step completed">
+                        <div class="step-icon">
+                            <i class="fas fa-paper-plane"></i>
+                        </div>
+                        <div class="step-text">Recebido</div>
+                    </div>
+                    <div class="step active">
+                        <div class="step-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <div class="step-text">Em Análise</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="step-text">Contato</div>
+                    </div>
+                </div>
+            </div>
+            
+            <p>Entraremos em contato em breve através do telefone ou e-mail informado.</p>
+            
+            <div class="action-buttons">
+                <a href="index.html" class="btn-primary">Voltar ao Início</a>
+                <a href="#" class="btn-secondary" id="check-status-btn">Verificar Status</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="bottom-nav">
+        <a href="index.html" class="nav-item">
+            <i class="fas fa-home"></i>
+            <span>Início</span>
+        </a>
+        <a href="#" class="nav-item active">
+            <i class="fas fa-clipboard-check"></i>
+            <span>Status</span>
+        </a>
+        <a href="#" class="nav-item">
+            <i class="fas fa-file-contract"></i>
+            <span>Contrato</span>
+        </a>
+        <a href="#" class="nav-item">
+            <i class="fas fa-headset"></i>
+            <span>Suporte</span>
+        </a>
+    </nav>
+
+    <script>
+        // Simular verificação de status
+        document.getElementById('check-status-btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            showNotification('Sua candidatura ainda está em análise. Por favor, aguarde nosso contato.');
+        });
+
+        // Recuperar nome do candidato da URL (se disponível)
+        window.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const nome = urlParams.get('nome');
+            
+            if (nome) {
+                const messageElement = document.querySelector('.confirmation-message');
+                messageElement.innerHTML = `Olá <strong>${nome}</strong>, agradecemos pelo seu interesse em fazer parte da equipe TOPWORK INTERNACIONAL. Seus dados foram enviados com sucesso e estão sendo analisados pela nossa central de recrutamento.`;
+                
+                // Mostrar notificação push após 2 segundos
+                setTimeout(function() {
+                    showPushNotification(`Olá ${nome}`, 'Sua candidatura foi recebida e está em análise pela nossa equipe.');
+                }, 2000);
+            }
+        });
+        
+        // Função para mostrar notificação estilo app
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.className = 'app-notification';
+            notification.innerHTML = `
+                <div class="notification-content">
+                    <i class="fas fa-info-circle"></i>
+                    <span>${message}</span>
+                </div>
+                <button class="notification-close"><i class="fas fa-times"></i></button>
+            `;
+            
+            document.body.appendChild(notification);
+            
+            // Animar entrada
+            setTimeout(() => {
+                notification.classList.add('show');
+            }, 10);
+            
+            // Configurar botão de fechar
+            const closeButton = notification.querySelector('.notification-close');
+            closeButton.addEventListener('click', function() {
+                notification.classList.remove('show');
+                setTimeout(() => {
+                    notification.remove();
+                }, 300);
+            });
+            
+            // Auto-fechar após 5 segundos
+            setTimeout(() => {
+                if (notification.parentNode) {
+                    notification.classList.remove('show');
+                    setTimeout(() => {
+                        notification.remove();
+                    }, 300);
+                }
+            }, 5000);
+        }
+        
+        // Função para mostrar notificação push
+        function showPushNotification(title, message) {
+            const notification = document.createElement('div');
+            notification.className = 'push-notification';
+            notification.innerHTML = `
+                <div class="push-notification-header">
+                    <img src="logo.svg" alt="TOPWORK" width="20" height="20">
+                    <span class="push-notification-title">TOPWORK INTERNACIONAL</span>
+                    <span class="push-notification-time">agora</span>
+                </div>
+                <div class="push-notification-body">
+                    <h4>${title}</h4>
+                    <p>${message}</p>
+                </div>
+            `;
+            
+            document.body.appendChild(notification);
+            
+            // Animar entrada
+            setTimeout(() => {
+                notification.classList.add('show');
+            }, 10);
+            
+            // Auto-fechar após 6 segundos
+            setTimeout(() => {
+                if (notification.parentNode) {
+                    notification.classList.remove('show');
+                    setTimeout(() => {
+                        notification.remove();
+                    }, 500);
+                }
+            }, 6000);
+            
+            // Adicionar evento de clique para fechar
+            notification.addEventListener('click', function() {
+                notification.classList.remove('show');
+                setTimeout(() => {
+                    notification.remove();
+                }, 500);
+            });
+        }
+    </script>
+</body>
+</html>

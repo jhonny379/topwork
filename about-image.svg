@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="300" viewBox="0 0 500 300">
+  <!-- Fundo com gradiente azul claro -->
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e6f2ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b3d9ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fundo com cantos arredondados -->
+  <rect width="500" height="300" rx="15" ry="15" fill="url(#bg-gradient)" />
+  
+  <!-- Elementos gráficos representando diferentes profissões -->
+  <g transform="translate(50, 50)">
+    <!-- Ícone de Negócios/Escritório -->
+    <circle cx="80" cy="50" r="40" fill="#0066b2" opacity="0.9" />
+    <path d="M80 25 v50 M65 35 h30 M65 65 h30" stroke="white" stroke-width="4" fill="none" />
+    <!-- Ícone de Tecnologia -->
+    <circle cx="200" cy="50" r="40" fill="#00a651" opacity="0.9" />
+    <path d="M185 35 h30 M200 35 v30 M185 65 h30" stroke="white" stroke-width="4" fill="none" />
+    
+    <!-- Ícone de Logística/Transporte -->
+    <circle cx="320" cy="50" r="40" fill="#f7941d" opacity="0.9" />
+    <path d="M300 50 h40 M340 40 v20 M300 40 v20" stroke="white" stroke-width="4" fill="none" />
+  </g>
+  
+  <!-- Elementos conectando os círculos (rede) -->
+  <g stroke="#0066b2" stroke-width="2" stroke-dasharray="5,5">
+    <line x1="130" y1="100" x2="200" y2="100" />
+    <line x1="240" y1="100" x2="320" y2="100" />
+  </g>
+  
+  <!-- Texto "Conectando Talentos" -->
+  <text x="250" y="170" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#0066b2">Conectando Talentos</text>
+  
+  <!-- Ícones de pessoas diversas na parte inferior -->
+  <g transform="translate(100, 200)">
+    <circle cx="50" cy="20" r="15" fill="#0066b2" />
+    <circle cx="100" cy="20" r="15" fill="#00a651" />
+    <circle cx="150" cy="20" r="15" fill="#f7941d" />
+    <circle cx="200" cy="20" r="15" fill="#e6007e" />
+    <circle cx="250" cy="20" r="15" fill="#662d91" />
+  </g>
+  
+  <!-- Linhas conectando pessoas ao texto -->
+  <g stroke="#0066b2" stroke-width="1" stroke-dasharray="3,3">
+    <line x1="150" y1="220" x2="200" y2="180" />
+    <line x1="200" y1="220" x2="225" y2="180" />
+    <line x1="250" y1="220" x2="250" y2="180" />
+    <line x1="300" y1="220" x2="275" y2="180" />
+    <line x1="350" y1="220" x2="300" y2="180" />
+  </g>
+  
+  <!-- Brilho decorativo -->
+  <circle cx="400" cy="50" r="20" fill="white" opacity="0.3" />
+  <circle cx="420" cy="70" r="10" fill="white" opacity="0.2" />
+  <circle cx="80" cy="250" r="15" fill="white" opacity="0.2" />
+  <circle cx="60" cy="230" r="8" fill="white" opacity="0.3" />
+  
+
+  
+  <!-- Caminhão secundário (mais distante) -->
+  <g transform="translate(400, 280) scale(0.5)">
+    <!-- Cabine -->
+    <rect x="0" y="-50" width="80" height="50" rx="5" fill="#003366"/>
+    <rect x="60" y="-30" width="20" height="30" fill="#003366"/>
+    
+    <!-- Para-brisa -->
+    <rect x="10" y="-40" width="40" height="25" rx="2" fill="#87CEEB"/>
+    
+    <!-- Carroceria -->
+    <rect x="80" y="-60" width="150" height="60" fill="#0066b2"/>
+    
+    <!-- Rodas -->
+    <circle cx="30" cy="0" r="15" fill="#000000"/>
+    <circle cx="30" cy="0" r="8" fill="#333333"/>
+    
+    <circle cx="120" cy="0" r="15" fill="#000000"/>
+    <circle cx="120" cy="0" r="8" fill="#333333"/>
+    
+    <circle cx="200" cy="0" r="15" fill="#000000"/>
+    <circle cx="200" cy="0" r="8" fill="#333333"/>
+  </g>
+  
+  <!-- Carro (mais próximo) -->
+  <g transform="translate(50, 290) scale(0.6)">
+    <!-- Corpo do carro -->
+    <rect x="0" y="-30" width="100" height="30" rx="10" fill="#CC0000"/>
+    
+    <!-- Janelas -->
+    <rect x="20" y="-25" width="60" height="15" rx="5" fill="#87CEEB"/>
+    
+    <!-- Rodas -->
+    <circle cx="25" cy="0" r="10" fill="#000000"/>
+    <circle cx="25" cy="0" r="5" fill="#333333"/>
+    
+    <circle cx="75" cy="0" r="10" fill="#000000"/>
+    <circle cx="75" cy="0" r="5" fill="#333333"/>
+  </g>
+  
+  <!-- Árvores -->
+  <g transform="translate(30, 250)">
+    <rect x="0" y="-40" width="10" height="40" fill="#8B4513"/>
+    <ellipse cx="5" cy="-50" rx="20" ry="25" fill="#228B22"/>
+  </g>
+  
+  <g transform="translate(550, 250)">
+    <rect x="0" y="-50" width="12" height="50" fill="#8B4513"/>
+    <ellipse cx="6" cy="-60" rx="25" ry="30" fill="#228B22"/>
+  </g>
+  
+  <!-- Placa de sinalização -->
+  <g transform="translate(500, 230)">
+    <rect x="0" y="-50" width="5" height="50" fill="#A9A9A9"/>
+    <rect x="-15" y="-50" width="35" height="25" rx="2" fill="#0066b2"/>
+    <text x="-10" y="-35" font-family="Arial, sans-serif" font-size="10" fill="#ffffff">TOP</text>
+  </g>
+</svg>

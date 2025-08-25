@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <!-- Círculo externo (globo) -->
+  <circle cx="150" cy="150" r="140" fill="#0066b2" stroke="#003366" stroke-width="5"/>
+  
+  <!-- Linhas do globo -->
+  <path d="M150,10 v280" stroke="#003366" stroke-width="5" fill="none"/>
+  <path d="M10,150 h280" stroke="#003366" stroke-width="5" fill="none"/>
+  <ellipse cx="150" cy="150" rx="100" ry="140" stroke="#003366" stroke-width="5" fill="none"/>
+  <ellipse cx="150" cy="150" rx="140" ry="100" stroke="#003366" stroke-width="5" fill="none"/>
+  
+  <!-- Continentes (simplificados) -->
+  <path d="M80,80 q20,-10 40,0 q10,20 30,10 q-10,30 -40,40 q-30,-10 -40,-30 q-5,-10 10,-20 z" fill="white"/>
+  <path d="M200,90 q20,10 30,30 q-5,20 -20,30 q-20,-5 -30,-20 q5,-30 20,-40 z" fill="white"/>
+  <path d="M120,180 q30,10 60,-5 q10,20 0,40 q-30,10 -50,0 q-20,-15 -10,-35 z" fill="white"/>
+  
+  <!-- Pasta (maleta) -->
+  <rect x="110" y="120" width="80" height="60" rx="5" ry="5" fill="#003366"/>
+  <rect x="130" y="110" width="40" height="10" rx="2" ry="2" fill="#003366"/>
+  <rect x="145" y="160" width="10" height="10" rx="2" ry="2" fill="white"/>
+  <path d="M110,140 h80" stroke="white" stroke-width="3" fill="none"/>
+  
+  <!-- Texto TOPWORK -->
+  <text x="150" y="250" font-family="Arial, sans-serif" font-size="0" text-anchor="middle" fill="#003366">
+    TOPWORK
+  </text>
+</svg>
